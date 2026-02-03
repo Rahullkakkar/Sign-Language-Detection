@@ -23,13 +23,13 @@ import io
 import xml.etree.ElementTree as ET
 import argparse
 
-os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'    # Suppress TensorFlow logging (1)
+os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'   
 import tensorflow.compat.v1 as tf
 from PIL import Image
 from object_detection.utils import dataset_util, label_map_util
 from collections import namedtuple
 
-# Initiate argument parser
+
 parser = argparse.ArgumentParser(
     description="Sample TensorFlow XML-to-TFRecord converter")
 parser.add_argument("-x",
